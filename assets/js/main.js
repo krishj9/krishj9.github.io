@@ -91,8 +91,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const filterValue = button.getAttribute('data-filter');
 
       initiativeCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue) {
+        const categories = (card.getAttribute('data-category') || '').trim().split(/\s+/);
+        if (filterValue === 'all' || categories.includes(filterValue)) {
           card.style.display = 'flex';
           setTimeout(() => {
             card.style.opacity = '1';
@@ -121,8 +121,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const filterValue = button.getAttribute('data-oss-filter');
 
       ossCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue) {
+        const categories = (card.getAttribute('data-category') || '').trim().split(/\s+/);
+        if (filterValue === 'all' || categories.includes(filterValue)) {
           card.style.display = 'flex';
           setTimeout(() => {
             card.style.opacity = '1';

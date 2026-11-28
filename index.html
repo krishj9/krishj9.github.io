@@ -236,7 +236,7 @@ description: "Executive Technology Leader with 25+ years of experience driving d
         
         <div class="initiative-details">
           <div class="detail-row">
-            <strong>Context &amp; Role:</strong> Designed automated financial onboarding state-machine blueprint.
+            <strong>Context &amp; Role:</strong> Architected automated financial onboarding platform with LangGraph orchestration and AgentCore Runtime.
           </div>
           <div class="detail-row">
             <strong>Tech Execution:</strong>
@@ -246,12 +246,13 @@ description: "Executive Technology Leader with 25+ years of experience driving d
               <span class="tech-tag">FastAPI</span>
               <span class="tech-tag">React</span>
               <span class="tech-tag">Terraform AWS</span>
+              <span class="tech-tag">Python</span>
             </div>
           </div>
         </div>
 
         <div class="outcome-box">
-          <strong>Outcome:</strong> Orchestrated automated document validation, risk evaluation, and resilient cloud infrastructure.
+          <strong>Outcome:</strong> Orchestrated automated document extraction, deterministic risk scoring, compliance evaluation, artifact packaging, and resilient cloud infrastructure.
         </div>
       </div>
 
@@ -323,19 +324,19 @@ description: "Executive Technology Leader with 25+ years of experience driving d
       <button class="filter-btn active" data-oss-filter="all">All Blueprints</button>
       <button class="filter-btn" data-oss-filter="agentic">Agentic AI &amp; LLMs</button>
       <button class="filter-btn" data-oss-filter="ml">Predictive ML &amp; Ranking</button>
-      <button class="filter-btn" data-oss-filter="fintech">Fintech &amp; SRE Systems</button>
+      <button class="filter-btn" data-oss-filter="fintech">Fintech &amp; Multi-Agent</button>
     </div>
 
     <div class="oss-grid">
 
       <!-- Blueprint 1: Loan Origination -->
-      <div class="oss-card" data-category="agentic">
+      <div class="oss-card" data-category="agentic fintech">
         <div class="oss-card-header">
           <span class="oss-badge agentic">MULTI-AGENT WORKFLOW</span>
         </div>
         <h4>Agentic Loan Origination Platform</h4>
         <p class="oss-card-desc">
-          Automated multi-agent financial onboarding state-machine orchestration featuring dynamic document extraction, automated KYC validation, risk evaluation, and human-in-the-loop audit gates.
+          End-to-end agentic loan origination platform using LangGraph orchestration, AgentCore Runtime, FastAPI backend, React UI, and Terraform-managed AWS infrastructure — featuring automated document extraction, canonical schemas, deterministic risk scoring, compliance evaluation, artifact packaging, and human-in-the-loop audit gates.
         </p>
         <div class="tech-tag-container">
           <span class="tech-tag">LangGraph</span>
@@ -343,6 +344,7 @@ description: "Executive Technology Leader with 25+ years of experience driving d
           <span class="tech-tag">FastAPI</span>
           <span class="tech-tag">React</span>
           <span class="tech-tag">Terraform AWS</span>
+          <span class="tech-tag">Python</span>
         </div>
         <a href="https://github.com/krishj9/agentic-loan-origination" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
           <span>View Repository</span>
@@ -350,42 +352,68 @@ description: "Executive Technology Leader with 25+ years of experience driving d
         </a>
       </div>
 
-      <!-- Blueprint 2: Contact Center AI -->
-      <div class="oss-card" data-category="agentic">
+      <!-- Blueprint 2: Property Claims Copilot -->
+      <div class="oss-card" data-category="agentic ml">
         <div class="oss-card-header">
-          <span class="oss-badge agentic">CONVERSATIONAL AI &amp; RAG</span>
+          <span class="oss-badge agentic">MULTI-AGENT CLAIMS &amp; RAG</span>
         </div>
-        <h4>Contact Center AI Agent Platform</h4>
+        <h4>Property Claims Copilot</h4>
         <p class="oss-card-desc">
-          Enterprise customer service intelligence platform orchestrating multi-agent intent routing, real-time audio/chat transcript summarization, and vector knowledge retrieval.
+          Multi-carrier agentic AI platform for property insurance FNOL, HO-3 coverage RAG, 3-tier predictive fraud screening, and human-in-the-loop adjudication — with offline-first Expo mobile app, MCP tools, and simulated A2A inspection partner integration.
         </p>
         <div class="tech-tag-container">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">LangChain</span>
+          <span class="tech-tag">LangGraph</span>
+          <span class="tech-tag">Hybrid RAG</span>
+          <span class="tech-tag">Predictive Fraud ML</span>
+          <span class="tech-tag">MCP &amp; A2A</span>
+          <span class="tech-tag">Expo Mobile</span>
           <span class="tech-tag">FastAPI</span>
-          <span class="tech-tag">Enterprise RAG</span>
-          <span class="tech-tag">Vector Search</span>
+          <span class="tech-tag">Docker</span>
         </div>
-        <a href="https://github.com/krishj9/CCAgentPlatform-AI" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
+        <a href="https://github.com/krishj9/property-claims-copilot" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
           <span>View Repository</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
       </div>
 
-      <!-- Blueprint 3: Mortgage Assistant AI -->
+      <!-- Blueprint 3: Contact Center AI -->
       <div class="oss-card" data-category="agentic">
+        <div class="oss-card-header">
+          <span class="oss-badge agentic">CONVERSATIONAL AI &amp; REAL-TIME RAG</span>
+        </div>
+        <h4>Contact Center AI Agent Platform</h4>
+        <p class="oss-card-desc">
+          Browser-based AI agent helper for enterprise customer support where human agents receive real-time audio transcription, classifier-based intent detection, grounded next-best actions via hybrid policy RAG, and automated post-call summary artifacts.
+        </p>
+        <div class="tech-tag-container">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">LangChain</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">React 19</span>
+          <span class="tech-tag">pgvector</span>
+          <span class="tech-tag">WebRTC Audio</span>
+        </div>
+        <a href="https://github.com/krishj9/ContactCenterAgentPlatform" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
+          <span>View Repository</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+      <!-- Blueprint 4: Mortgage Assistant AI -->
+      <div class="oss-card" data-category="agentic fintech">
         <div class="oss-card-header">
           <span class="oss-badge agentic">FINANCIAL GENAI ASSISTANT</span>
         </div>
         <h4>Mortgage Underwriting &amp; Advisory Assistant AI</h4>
         <p class="oss-card-desc">
-          Intelligent mortgage underwriting assistant integrating document intelligence, borrower eligibility verification, guideline compliance checking, and contextual conversational flows.
+          Intelligent mortgage loan officer and borrower copilot combining conversational chat intake, multi-document understanding (W-2, pay stubs, bank statements), automated DTI/LTV eligibility calculation, and strict human-in-the-loop approval guardrails.
         </p>
         <div class="tech-tag-container">
           <span class="tech-tag">Python</span>
           <span class="tech-tag">LLMs &amp; Prompt Engineering</span>
           <span class="tech-tag">Document AI</span>
           <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">React</span>
         </div>
         <a href="https://github.com/krishj9/mortgage-assistant-ai" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
           <span>View Repository</span>
@@ -393,130 +421,47 @@ description: "Executive Technology Leader with 25+ years of experience driving d
         </a>
       </div>
 
-      <!-- Blueprint 4: Bank Account Onboarding -->
-      <div class="oss-card" data-category="fintech">
+      <!-- Blueprint 5: Asset Management -->
+      <div class="oss-card" data-category="fintech agentic">
         <div class="oss-card-header">
-          <span class="oss-badge fintech">FINTECH &amp; COMPLIANCE</span>
+          <span class="oss-badge fintech">BEDROCK MULTI-AGENT FINTECH</span>
         </div>
-        <h4>Automated Bank Account Onboarding Engine</h4>
+        <h4>Autonomous Portfolio Construction &amp; Rebalancing Platform</h4>
         <p class="oss-card-desc">
-          End-to-end digital customer verification and bank account opening system featuring automated KYC/AML checks, identity heuristics, and resilient microservice integration.
+          AWS Bedrock multi-agent platform for autonomous portfolio construction and rebalancing — computing asset drift thresholds, tax-efficient trade generation, quantitative factor models, and multi-agent execution workflows.
         </p>
         <div class="tech-tag-container">
+          <span class="tech-tag">AWS Bedrock</span>
+          <span class="tech-tag">Multi-Agent</span>
           <span class="tech-tag">Python</span>
           <span class="tech-tag">FastAPI</span>
-          <span class="tech-tag">KYC / Identity APIs</span>
-          <span class="tech-tag">Docker</span>
-          <span class="tech-tag">CI/CD</span>
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Terraform AWS</span>
         </div>
-        <a href="https://github.com/krishj9/BANK-ACCOUNT-ONBOARDING" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
+        <a href="https://github.com/krishj9/AssetManagement" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
           <span>View Repository</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
       </div>
 
-      <!-- Blueprint 5: Auto Insurance ML -->
+      <!-- Blueprint 6: Auto Insurance ML -->
       <div class="oss-card" data-category="ml">
         <div class="oss-card-header">
           <span class="oss-badge ml">PREDICTIVE ML MODEL</span>
         </div>
         <h4>Auto Insurance Premium Predictor ML</h4>
         <p class="oss-card-desc">
-          Supervised machine learning pipeline for actuarial risk assessment, loss ratio optimization, feature engineering, and high-precision premium tier regression scoring.
+          Production-aligned machine learning pipeline for vehicle insurance premium risk scoring and estimation. Automates feature engineering, data validation, and champion model selection across Linear Regression, Random Forest, and XGBoost with FastAPI inference.
         </p>
         <div class="tech-tag-container">
           <span class="tech-tag">XGBoost</span>
           <span class="tech-tag">Random Forest</span>
           <span class="tech-tag">Scikit-Learn</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">React</span>
           <span class="tech-tag">Pandas</span>
-          <span class="tech-tag">MLflow</span>
         </div>
         <a href="https://github.com/krishj9/Auto-Insurance-Premium-Predictor-ML" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
-          <span>View Repository</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <!-- Blueprint 6: Bank Offer Feed Ranking -->
-      <div class="oss-card" data-category="ml">
-        <div class="oss-card-header">
-          <span class="oss-badge ml">RECOMMENDATION ENGINE</span>
-        </div>
-        <h4>Bank Offer Feed Ranking &amp; Personalization</h4>
-        <p class="oss-card-desc">
-          High-throughput personalized offer recommendation system combining collaborative filtering, customer financial segmentation, and real-time propensity scoring.
-        </p>
-        <div class="tech-tag-container">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">Ranking Algorithms</span>
-          <span class="tech-tag">Personalization ML</span>
-          <span class="tech-tag">FastAPI</span>
-        </div>
-        <a href="https://github.com/krishj9/Bank-Offer-Feed-Ranking" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
-          <span>View Repository</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <!-- Blueprint 7: QuantSignal -->
-      <div class="oss-card" data-category="fintech">
-        <div class="oss-card-header">
-          <span class="oss-badge fintech">QUANTITATIVE ANALYTICS</span>
-        </div>
-        <h4>QuantSignal: Algorithmic Signal Engine</h4>
-        <p class="oss-card-desc">
-          Quantitative market analytics pipeline computing multi-factor indicators, statistical momentum signals, time-series transformations, and backtesting performance metrics.
-        </p>
-        <div class="tech-tag-container">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">NumPy</span>
-          <span class="tech-tag">Pandas</span>
-          <span class="tech-tag">Time Series</span>
-          <span class="tech-tag">Financial Analytics</span>
-        </div>
-        <a href="https://github.com/krishj9/QuantSignal" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
-          <span>View Repository</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <!-- Blueprint 8: Portfolio Rebalancer -->
-      <div class="oss-card" data-category="fintech">
-        <div class="oss-card-header">
-          <span class="oss-badge fintech">FINANCIAL ASSET ALLOCATION</span>
-        </div>
-        <h4>Automated Portfolio Rebalancer</h4>
-        <p class="oss-card-desc">
-          Asset allocation and rebalancing engine calculating target portfolio weight divergence, asset drift thresholds, tax-efficient trade generation, and execution orders.
-        </p>
-        <div class="tech-tag-container">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">Optimization Models</span>
-          <span class="tech-tag">Portfolio Theory</span>
-          <span class="tech-tag">Financial Logic</span>
-        </div>
-        <a href="https://github.com/krishj9/PortfolioRebalancer" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
-          <span>View Repository</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <!-- Blueprint 9: Incident Ledger -->
-      <div class="oss-card" data-category="fintech">
-        <div class="oss-card-header">
-          <span class="oss-badge fintech">SRE &amp; INCIDENT AUDIT</span>
-        </div>
-        <h4>Enterprise Incident Ledger &amp; Management</h4>
-        <p class="oss-card-desc">
-          Site reliability engineering and incident response ledger tracking post-mortem states, SLA breaches, audit trails, and automated root cause analysis reporting.
-        </p>
-        <div class="tech-tag-container">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">PostgreSQL</span>
-          <span class="tech-tag">Event Logging</span>
-          <span class="tech-tag">SRE Standards</span>
-        </div>
-        <a href="https://github.com/krishj9/Incident-Ledger" target="_blank" rel="noopener noreferrer" class="btn-oss-repo">
           <span>View Repository</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
         </a>
